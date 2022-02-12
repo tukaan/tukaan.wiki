@@ -4,7 +4,7 @@ If you want to create a Tukaan app, you first need to instantiate the `tukaan.Ap
 
 The `run` method of the main window will start the main event loop, which will listen for events in the GUI (like mouse-clicks, key-presses). 
 <details>
-<summary>open this &lt;details&gt; element to see how this main event loop works (in pseudocode)</summary>
+<summary>Open this &lt;details&gt; element to see how this main event loop works (in pseudocode)</summary>
 
 ```python
 while main_window_is_open():
@@ -26,7 +26,7 @@ app = tukaan.App()
 
 app.run()
 ```
-Or alternatively, thank to context managers, you can use the with statement, which will ensure, that the `run` method is called, when the program exists from it.
+Or alternatively, thanks to context managers, you can use the with statement, which will ensure, that the `run` method is called, when the program exists from it.
 ```python
 import tukaan
 
@@ -37,9 +37,8 @@ with tukaan.App() as app:
 # Things you can do with a window in Tukaan
 
 ## Methods
-***
 
-## Restore
+### Restore
 Restores the window (makes it to be normal status), regardless of what state it was in.
 
 ```python
@@ -55,7 +54,7 @@ def restore(self) -> None: ...
 
 </details>
 
-## Maximize
+### Maximize
 Maximizes the window.
 
 ```python
@@ -71,7 +70,7 @@ def maximize(self) -> None: ...
 
 </details>
 
-## Minimize
+### Minimize
 Minimizes the window.
 
 ```python
@@ -88,7 +87,7 @@ def minimize(self) -> None: ...
 </details>
 
 
-## Fullscreen
+### Fullscreen
 Makes the window fill the whole screen. Nothing is visible except the content of the window.
 
 ```python
@@ -105,7 +104,7 @@ def fullscreen(self) -> None: ...
 </details>
 
 
-## Focus
+### Focus
 Forces the window to come into focus. On most platforms, this just causes the application icon to blink in the panel/taskbar.
 
 ```python
@@ -121,7 +120,7 @@ def focus(self) -> None: ...
 
 </details>
 
-## Group
+### Group
 Groups the window with another window.
 
 ```python
@@ -138,11 +137,10 @@ def group(self, other: WindowManager) -> None: ...
 </details>
 
 ## Properties, and getter-setter methods
-***
 
 You can query all window attributes with the `window.get_<attribute_name>` method, or with the `window.<attribute_name>` property
 
-## Title
+### Title
 By default, the title of the window will be "Tukaan window". You can change or query it with the `title` property, or with the `get_title` and `set_title` methods. You can also set this when creating the window.
 
 ```python
@@ -166,7 +164,7 @@ def set_title(self, new_title: str = ...) -> None: ...
 </details>
 
 
-## Size
+### Size
 By default, the size of the window is 200 by 200 pixels. You can change or query it with the `size` property, or with the `get_size` and`set_size` methods. You can change or query both the width and height with the `width` or `height` property, or with the `get_{width|height}` and `set_{width|height}` methods. You can also set the width and height when creating the window. 
 
 ```python
@@ -193,7 +191,7 @@ def set_size(self, new_size: Union[Size, tuple[int, int], int]) -> None: ...
 
 </details>
 
-## Position
+### Position
 You can change or query the window's position with the `position` property, or with the `get_position` and`set_position` methods. You can change or query both the x and y position with the `x` or `y` property, or with the `get_{x|y}` and `set_{x|y}` methods.
 
 ```python
@@ -218,7 +216,7 @@ def set_position(self, new_position: Union[Position, tuple[int, int], int, Liter
 
 </details>
 
-## On close callback
+### On close callback
 ```python
 def func():
     if CAN_BE_CLOSED:
