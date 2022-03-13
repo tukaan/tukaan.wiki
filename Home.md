@@ -1,2 +1,2 @@
-### Welcome to the tukaan wiki!
-This is supposed to be a documentation, because I'm too lazy to make it any other way.
+### Welcome to the Tukaan wiki!
+Please use the new documentation site instead: https://tukaan.github.io/docs/
